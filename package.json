@@ -1,0 +1,29 @@
+{
+  "name": "base58-cli",
+  "version": "1.0.1",
+  "description": "Command-line Base58 encoder/decoder",
+  "type": "module",
+  "main": "./index.js",
+  "bin": {
+    "base58-cli": "./index.js"
+  },
+  "files": [
+    "index.js",
+    "README.md"
+  ],
+  "keywords": [
+    "base58",
+    "cli",
+    "encode",
+    "decode",
+    "bitcoin",
+    "solana",
+    "crypto",
+    "command-line",
+    "base58check"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "base58-core": "^1.0.0"
+  }
+}
